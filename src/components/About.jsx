@@ -11,7 +11,7 @@ const stats = [
 
 const facts = [
     { icon: Sparkles, label: 'Focus', value: 'AI automation & agentic systems' },
-    { icon: GraduationCap, label: 'Education', value: "Bachelor's in Computer Science" },
+    { icon: GraduationCap, label: 'Education', value: 'Final-year BSc Computer Science student' },
     { icon: Briefcase, label: 'Most recently', value: 'Full Stack Intern, Landsiedel NLP Training' },
 ]
 
@@ -22,8 +22,8 @@ const About = () => (
         <div className='grid gap-10 lg:grid-cols-[1.4fr_1fr]'>
             <Reveal className='space-y-5 text-lg leading-relaxed text-muted'>
                 <p>
-                    I'm a Software Developer and AI Automation Engineer with a{' '}
-                    <span className='text-fg'>Bachelor's degree in Computer Science</span>. I build full-stack and
+                    I'm a Software Developer and AI Automation Engineer in the{' '}
+                    <span className='text-fg'>final year of a BSc in Computer Science</span>. I build full-stack and
                     AI-powered applications end to end, from system design and implementation through testing,
                     evaluation, deployment and monitoring.
                 </p>

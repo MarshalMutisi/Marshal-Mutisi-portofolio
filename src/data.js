@@ -1,4 +1,5 @@
 import aiWorkflowImg from './images/ai-business-workflow.png'
+import agenticRagImg from './images/agentic-rag.png'
 import cvCopilotImg from './images/cv-copilot.png'
 import lingoImg from './images/lingoacademic.png'
 import n8nergeticImg from './images/n8nergetic.png'
@@ -15,7 +16,7 @@ export const profile = {
     github: 'https://github.com/MarshalMutisi',
     linkedin: 'https://linkedin.com/in/marshal-mutisi-34a07a298',
     // CV lives in /public; set to null to hide the "Download CV" button in the hero.
-    cvUrl: '/Marshal-Mutisi-latest-Resume.pdf',
+    cvUrl: '/Marshal%20Mutisi%20Resume.pdf',
 }
 
 export const navLinks = [
@@ -47,6 +48,14 @@ export const featuredProject = {
 }
 
 export const projects = [
+    {
+        title: 'Agentic RAG',
+        description: "Multi-user Q&A over your own documents. A LangGraph agent searches your private knowledge base, grades the evidence, falls back to web search when it's weak, and answers with numbered citations, or says when it can't find enough.",
+        tags: ['LangGraph', 'FastAPI', 'Qdrant', 'Groq', 'Tavily', 'Next.js'],
+        github: 'https://github.com/MarshalMutisi/Agentic_Rag',
+        link: 'https://agentic-rag-6zmo.onrender.com/',
+        image: agenticRagImg,
+    },
     {
         title: 'CV Copilot',
         description: 'AI job-application assistant: RAG over your own CV, a job-match analyzer that scores fit and drafts cover letters, and an application tracker. Runs in under 512MB RAM.',
