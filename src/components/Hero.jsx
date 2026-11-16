@@ -77,7 +77,7 @@ const PipelineCard = () => {
                         e.preventDefault()
                         scrollToId('projects')
                     }}
-                    className='text-subtle transition-colors hover:text-accent-soft'
+                    className='-my-2 inline-block py-2 pr-2 text-subtle transition-colors hover:text-accent-soft'
                 >
                     view project →
                 </a>
@@ -102,7 +102,7 @@ const Hero = () => (
             aria-hidden
         />
 
-        <div className='relative mx-auto grid max-w-6xl items-center gap-14 px-4 pt-32 pb-20 sm:px-6 md:pt-40 lg:grid-cols-[1.15fr_1fr] lg:pb-28'>
+        <div className='relative mx-auto grid max-w-6xl items-center gap-14 px-4 pt-28 pb-14 sm:px-6 md:pt-32 lg:grid-cols-[1.15fr_1fr] lg:pb-20'>
             <motion.div initial='hidden' animate='show'>
                 <motion.div
                     variants={fadeUp}
@@ -123,9 +123,9 @@ const Hero = () => (
                 <motion.h1
                     variants={fadeUp}
                     custom={2}
-                    className='text-4xl leading-[1.05] font-semibold tracking-tight text-fg sm:text-6xl'
+                    className='text-4xl leading-[1.05] font-semibold tracking-tight text-balance text-fg sm:text-6xl lg:text-5xl xl:text-[3.375rem]'
                 >
-                    I build AI agents and automation{' '}
+                    I build software and <span className='whitespace-nowrap'>AI-powered</span> systems{' '}
                     <span className='bg-linear-to-r from-accent-soft via-violet-300 to-fuchsia-300 bg-clip-text text-transparent'>
                         that actually ship.
                     </span>

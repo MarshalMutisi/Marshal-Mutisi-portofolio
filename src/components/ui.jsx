@@ -18,14 +18,20 @@ export const Reveal = ({ children, delay = 0, y = 14, className }) => (
     </motion.div>
 )
 
-export const Section = ({ id, children, className = '' }) => (
-    <section id={id} className={`mx-auto max-w-6xl scroll-mt-20 px-4 py-20 sm:px-6 sm:py-28 ${className}`}>
-        {children}
+export const Section = ({ id, children, divider = true, className = '' }) => (
+    <section id={id} className={`scroll-mt-16 ${className}`}>
+        {divider && (
+            <div
+                aria-hidden
+                className='mx-auto h-px max-w-6xl bg-linear-to-r from-transparent via-white/25 to-transparent'
+            />
+        )}
+        <div className='mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14'>{children}</div>
     </section>
 )
 
 export const SectionHeading = ({ eyebrow, title, description }) => (
-    <Reveal className='mb-12 max-w-2xl'>
+    <Reveal className='mb-8 max-w-2xl sm:mb-10'>
         <p className='mb-3 font-mono text-xs uppercase tracking-[0.2em] text-accent-soft'>{eyebrow}</p>
         <h2 className='text-3xl font-semibold tracking-tight text-fg sm:text-4xl'>{title}</h2>
         {description && <p className='mt-4 text-base leading-relaxed text-muted sm:text-lg'>{description}</p>}

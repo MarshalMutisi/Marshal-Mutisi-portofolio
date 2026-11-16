@@ -10,7 +10,7 @@ import pizzaImg from './images/pizza.png'
 
 export const profile = {
     name: 'Marshal Mutisi',
-    role: 'Software Developer & AI Automation Engineer',
+    role: 'Software Engineer & AI Engineer',
     email: 'mutisimarshal@gmail.com',
     phone: '+263 78 977 3927',
     location: 'Harare, Zimbabwe · Open to remote',

@@ -21,13 +21,13 @@ const facts = [
 ]
 
 const About = () => (
-    <Section id='about'>
+    <Section id='about' divider={false}>
         <SectionHeading eyebrow='01 · About' title='Engineering practical AI, end to end.' />
 
         <div className='grid gap-10 lg:grid-cols-[1.4fr_1fr]'>
             <Reveal className='space-y-5 text-lg leading-relaxed text-muted'>
                 <p>
-                    I'm a Software Developer and AI Automation Engineer with a{' '}
+                    I'm a Software Engineer and AI Engineer with a{' '}
                     <span className='text-fg'>BSc in Computer Science</span> from IU International University of
                     Applied Sciences. I design, build, test and deploy scalable web applications, LLM-powered agents
                     and intelligent automation workflows.

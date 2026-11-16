@@ -76,7 +76,7 @@ const Contact = () => {
                         <div className='mt-2 flex items-center justify-between gap-3'>
                             <a
                                 href={`mailto:${profile.email}`}
-                                className='truncate text-lg font-medium text-fg transition-colors hover:text-accent-soft sm:text-xl'
+                                className='truncate py-1.5 text-lg font-medium text-fg transition-colors hover:text-accent-soft sm:text-xl'
                             >
                                 {profile.email}
                             </a>

@@ -10,6 +10,7 @@ import Experience from './components/Experience'
 import Projects from './components/Projects'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import BackToTop from './components/BackToTop'
 import { initLenis } from './lib/lenis'
 
 function App() {
@@ -30,7 +31,8 @@ function App() {
                 </main>
                 <Footer />
             </div>
-            <Toaster theme='dark' position='bottom-right' richColors closeButton />
+            <BackToTop />
+            <Toaster theme='dark' position='bottom-center' richColors closeButton />
         </MotionConfig>
     )
 }

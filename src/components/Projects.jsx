@@ -70,14 +70,16 @@ const FeaturedProject = () => (
                 href={fp.link}
                 target='_blank'
                 rel='noreferrer'
-                className='group relative flex min-h-[260px] items-center overflow-hidden border-t border-line bg-surface-2 py-10 pl-8 sm:pl-10 lg:border-t-0 lg:border-l'
+                className='group relative block aspect-[4/3] overflow-hidden border-t border-line bg-surface-2 sm:aspect-[16/10] lg:aspect-auto lg:border-t-0 lg:border-l'
             >
-                <div className='absolute inset-0 bg-linear-to-br from-accent/20 to-transparent' />
-                <img
-                    src={fp.image}
-                    alt={`${fp.title} screenshot`}
-                    className='relative w-[165%] max-w-none rounded-l-xl border border-line-strong shadow-2xl shadow-black/60 transition-transform duration-500 group-hover:-translate-x-3'
-                />
+                <div className='absolute inset-0 bg-linear-to-br from-accent/25 via-accent/5 to-transparent' />
+                <div className='absolute top-8 left-8 right-0 bottom-0 overflow-hidden rounded-tl-xl border-t border-l border-line-strong shadow-2xl shadow-black/60 sm:top-10 sm:left-10'>
+                    <img
+                        src={fp.image}
+                        alt={`${fp.title} screenshot`}
+                        className='size-full origin-top-left object-cover object-[12%_0%] transition-transform duration-500 group-hover:scale-[1.03]'
+                    />
+                </div>
             </a>
         </article>
     </Reveal>
@@ -138,7 +140,7 @@ const Projects = () => (
                 href='https://github.com/MarshalMutisi?tab=repositories'
                 target='_blank'
                 rel='noreferrer'
-                className='inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-fg'
+                className='inline-flex items-center gap-1.5 rounded-lg px-4 py-3 text-sm text-muted transition-colors hover:bg-white/5 hover:text-fg'
             >
                 See everything on GitHub <ArrowUpRight size={15} />
             </a>

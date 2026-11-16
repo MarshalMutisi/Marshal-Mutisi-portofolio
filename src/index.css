@@ -8,13 +8,13 @@
   --color-bg: #09090b;
   --color-surface: #111114;
   --color-surface-2: #18181c;
-  --color-line: rgb(255 255 255 / 0.08);
-  --color-line-strong: rgb(255 255 255 / 0.14);
+  --color-line: rgb(255 255 255 / 0.1);
+  --color-line-strong: rgb(255 255 255 / 0.18);
   --color-fg: #fafafa;
-  --color-muted: #a1a1aa;
-  --color-subtle: #71717a;
+  --color-muted: #cfcfd6;
+  --color-subtle: #a1a1ab;
   --color-accent: #6366f1;
-  --color-accent-soft: #818cf8;
+  --color-accent-soft: #a5b4fc;
 
   --animate-marquee: marquee 40s linear infinite;
   --animate-beam: beam-spin 6s linear infinite;

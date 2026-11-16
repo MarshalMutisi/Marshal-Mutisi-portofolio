@@ -105,6 +105,8 @@ const groups = [
         title: 'Cloud, DevOps & Testing',
         icon: Cloud,
         blurb: 'Shipping, running and testing it.',
+        // Full width on tablets so the two-column grid ends without a gap
+        wideTablet: true,
         items: [
             { name: 'Git', icon: SiGit },
             { name: 'GitHub Actions', icon: SiGithubactions },
@@ -126,13 +128,13 @@ const Skills = () => (
             description='From the model call to the database to the deploy, I work across the whole stack.'
         />
 
-        <div className='grid gap-4 md:grid-cols-2 lg:grid-cols-3'>
-            {groups.map(({ title, icon: GroupIcon, blurb, items, wide }, i) => (
+        <div className='grid grid-flow-dense gap-4 md:grid-cols-2 lg:grid-cols-3'>
+            {groups.map(({ title, icon: GroupIcon, blurb, items, wide, wideTablet }, i) => (
                 <Reveal
                     key={title}
                     delay={i * 0.06}
                     className={`group rounded-2xl border border-line bg-surface p-6 transition-colors hover:border-line-strong ${
-                        wide ? 'lg:col-span-2' : ''
+                        wide ? 'md:col-span-2' : wideTablet ? 'md:col-span-2 lg:col-span-1' : ''
                     }`}
                 >
                     <div className='mb-5 flex items-start gap-3'>
