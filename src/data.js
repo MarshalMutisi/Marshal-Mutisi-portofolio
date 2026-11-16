@@ -12,11 +12,12 @@ export const profile = {
     name: 'Marshal Mutisi',
     role: 'Software Developer & AI Automation Engineer',
     email: 'mutisimarshal@gmail.com',
-    phone: '+263 789 773 927',
+    phone: '+263 78 977 3927',
+    location: 'Harare, Zimbabwe · Open to remote',
     github: 'https://github.com/MarshalMutisi',
     linkedin: 'https://linkedin.com/in/marshal-mutisi-34a07a298',
     // CV lives in /public; set to null to hide the "Download CV" button in the hero.
-    cvUrl: '/Marshal%20Mutisi%20Resume.pdf',
+    cvUrl: '/Marshal%20Mutisi%20CV.pdf',
 }
 
 export const navLinks = [
@@ -28,7 +29,7 @@ export const navLinks = [
 ]
 
 export const featuredProject = {
-    title: 'AI Business Workflow Agent',
+    title: 'AI Business Workflow Automation Agent',
     date: 'Aug 2026 – Sep 2026',
     summary: 'An AI agent that handles customer emails end to end: it classifies each email, extracts the key details, checks the CRM and company policy, then creates tickets, updates records and drafts a reply.',
     highlights: [
@@ -41,7 +42,7 @@ export const featuredProject = {
         { value: 'HITL', label: 'approval gate' },
         { value: 'Live', label: 'ops dashboard' },
     ],
-    tags: ['Python', 'FastAPI', 'LangChain', 'LangGraph', 'MCP', 'RAG (pgvector)', 'Supabase', 'n8n', 'LangSmith', 'Next.js', 'Docker'],
+    tags: ['Python', 'FastAPI', 'Pydantic', 'LangChain', 'LangGraph', 'MCP', 'RAG (pgvector)', 'Supabase', 'n8n', 'LangSmith', 'Next.js', 'Docker'],
     github: 'https://github.com/MarshalMutisi/Al-Business-workflow',
     link: 'https://al-business-workflow-2.onrender.com/',
     image: aiWorkflowImg,
@@ -49,9 +50,9 @@ export const featuredProject = {
 
 export const projects = [
     {
-        title: 'Agentic RAG',
-        description: "Multi-user Q&A over your own documents. A LangGraph agent searches your private knowledge base, grades the evidence, falls back to web search when it's weak, and answers with numbered citations, or says when it can't find enough.",
-        tags: ['LangGraph', 'FastAPI', 'Qdrant', 'Groq', 'Tavily', 'Next.js'],
+        title: 'Agentic RAG – Multi-Source Knowledge Assistant',
+        description: "Multi-user document Q&A. A LangGraph agent searches each user's private knowledge base, has an LLM grade the evidence, falls back to web search and answers with numbered citations, admitting when evidence is too weak. Per-user data isolation, JWT auth and live-streamed agent steps.",
+        tags: ['Python', 'FastAPI', 'LangGraph', 'LangChain', 'Groq', 'Qdrant', 'Tavily', 'Next.js', 'TypeScript', 'Docker'],
         github: 'https://github.com/MarshalMutisi/Agentic_Rag',
         link: 'https://agentic-rag-6zmo.onrender.com/',
         image: agenticRagImg,
@@ -117,14 +118,14 @@ export const projects = [
 export const experiences = [
     {
         company: 'Landsiedel NLP Training',
-        role: 'Full Stack Developer Intern, IT Development',
+        role: 'Full Stack Development Intern',
+        location: 'Remote, Germany',
         duration: 'Jan 2025 – Jun 2025',
         description: 'Landsiedel NLP Training has led in communication and personal development for over 25 years. I contributed to the digital transformation of its web platforms.',
         responsibilities: [
-            'Designed and built responsive web interfaces in HTML and CSS across several projects.',
-            'Created AI-assisted, SEO-optimized content for an international website.',
-            'Developed dynamic web applications with PHP and MySQL.',
-            'Worked with subject-matter departments to turn requirements into working features.',
+            'Built responsive web interfaces in HTML/CSS and dynamic PHP/MySQL applications across several projects.',
+            'Turned business requirements into technical solutions, working with cross-departmental teams.',
+            'Improved online visibility by producing SEO-optimised content with AI tools.',
         ],
         tags: ['PHP', 'MySQL', 'HTML/CSS', 'SEO', 'AI Content'],
     },

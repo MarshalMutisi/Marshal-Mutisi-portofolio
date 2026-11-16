@@ -16,7 +16,10 @@ const Experience = () => (
                             <div className='flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between'>
                                 <div>
                                     <h3 className='text-xl font-semibold tracking-tight text-fg'>{exp.role}</h3>
-                                    <p className='mt-1 text-accent-soft'>{exp.company}</p>
+                                    <p className='mt-1 text-accent-soft'>
+                                        {exp.company}
+                                        {exp.location && <span className='text-subtle'> · {exp.location}</span>}
+                                    </p>
                                 </div>
                                 <span className='shrink-0 font-mono text-xs text-subtle sm:pt-1.5'>{exp.duration}</span>
                             </div>

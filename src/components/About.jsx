@@ -1,18 +1,23 @@
 import React from 'react'
-import { Sparkles, GraduationCap, Briefcase } from 'lucide-react'
+import { Sparkles, GraduationCap, Briefcase, MapPin } from 'lucide-react'
 import { Section, SectionHeading, Reveal } from './ui'
-import { projects } from '../data'
+import { profile, projects } from '../data'
 
 const stats = [
     { value: `${projects.length + 1}`, label: 'Shipped projects' },
     { value: '6 mo', label: 'Industry experience' },
-    { value: '20+', label: 'Technologies' },
+    { value: '50+', label: 'Technologies' },
 ]
 
 const facts = [
-    { icon: Sparkles, label: 'Focus', value: 'AI automation & agentic systems' },
-    { icon: GraduationCap, label: 'Education', value: 'Final-year BSc Computer Science student' },
-    { icon: Briefcase, label: 'Most recently', value: 'Full Stack Intern, Landsiedel NLP Training' },
+    { icon: Sparkles, label: 'Focus', value: 'Full-stack engineering & AI-powered systems' },
+    {
+        icon: GraduationCap,
+        label: 'Education',
+        value: 'BSc Computer Science, IU International University of Applied Sciences (2023 – 2026)',
+    },
+    { icon: Briefcase, label: 'Experience', value: 'Full Stack Development Intern, Landsiedel NLP Training' },
+    { icon: MapPin, label: 'Location', value: profile.location },
 ]
 
 const About = () => (
@@ -22,16 +27,16 @@ const About = () => (
         <div className='grid gap-10 lg:grid-cols-[1.4fr_1fr]'>
             <Reveal className='space-y-5 text-lg leading-relaxed text-muted'>
                 <p>
-                    I'm a Software Developer and AI Automation Engineer in the{' '}
-                    <span className='text-fg'>final year of a BSc in Computer Science</span>. I build full-stack and
-                    AI-powered applications end to end, from system design and implementation through testing,
-                    evaluation, deployment and monitoring.
+                    I'm a Software Developer and AI Automation Engineer with a{' '}
+                    <span className='text-fg'>BSc in Computer Science</span> from IU International University of
+                    Applied Sciences. I design, build, test and deploy scalable web applications, LLM-powered agents
+                    and intelligent automation workflows.
                 </p>
                 <p>
-                    My focus is <span className='text-fg'>workflow automation and generative AI</span>: agents built
-                    with LangGraph and MCP, RAG pipelines and n8n workflows, backed by working knowledge of cloud
-                    computing. I also spent six months as a full-stack intern at Landsiedel NLP Training, shipping
-                    PHP/MySQL web apps for an international website.
+                    I combine <span className='text-fg'>strong software engineering foundations</span> with practical
+                    experience in modern AI: agents built with LangGraph, Pydantic AI and MCP, RAG pipelines and n8n
+                    workflows, evaluated and traced with LangSmith and DeepEval. I also spent six months as a remote
+                    full-stack development intern at Landsiedel NLP Training, delivering client projects.
                 </p>
                 <p>
                     I care about software that runs <span className='text-fg'>cheaply and reliably</span>, like fitting

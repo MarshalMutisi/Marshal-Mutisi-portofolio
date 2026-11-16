@@ -3,29 +3,65 @@ import {
     SiReact, SiTailwindcss, SiJavascript, SiNodedotjs, SiMongodb, SiNextdotjs, SiTypescript,
     SiPython, SiDocker, SiExpress, SiPostgresql, SiMysql, SiSpringboot, SiFastapi, SiLangchain,
     SiGooglegemini, SiSupabase, SiPhp, SiGit, SiVercel, SiRender, SiOpenai, SiAnthropic, SiClaude,
+    SiPydantic, SiScikitlearn, SiGithubactions, SiLinux, SiAmazonwebservices, SiHtml5, SiCss3,
 } from 'react-icons/si'
-import { Aperture, Hexagon, Activity, GitBranch, Plug, Brain, Layout, Server, Database, Cloud, Workflow, Network, Layers, Zap } from 'lucide-react'
+import { FaJava } from 'react-icons/fa'
+import {
+    Aperture, Hexagon, Activity, GitBranch, Plug, Brain, Layout, Server, Database, Cloud, Workflow, Network,
+    Layers, Zap, Code2, Gauge, FlaskConical, ScanSearch, Bug, ShieldCheck, MessageSquareText, Languages,
+    TestTube2, ServerCog,
+} from 'lucide-react'
 import { Section, SectionHeading, Reveal } from './ui'
 
 const groups = [
     {
-        title: 'AI & Automation',
+        title: 'AI Engineering & Automation',
         icon: Brain,
-        blurb: 'Agents, retrieval and workflow automation.',
+        blurb: 'Agents, retrieval, LLM APIs and workflow automation.',
         wide: true,
         items: [
-            { name: 'n8n', icon: Workflow },
             { name: 'LangChain', icon: SiLangchain },
             { name: 'LangGraph', icon: GitBranch },
+            { name: 'Pydantic AI', icon: SiPydantic },
+            { name: 'n8n', icon: Workflow },
             { name: 'MCP', icon: Plug },
-            { name: 'LangSmith', icon: Activity },
+            { name: 'MCP Server Development', icon: ServerCog },
             { name: 'RAG', icon: Layers },
             { name: 'Multi-Agent', icon: Network },
-            { name: 'Gemini API', icon: SiGooglegemini },
-            { name: 'Groq', icon: Zap },
             { name: 'OpenAI API', icon: SiOpenai },
             { name: 'Anthropic API', icon: SiAnthropic },
+            { name: 'Groq API', icon: Zap },
+            { name: 'Gemini API', icon: SiGooglegemini },
             { name: 'Claude Code', icon: SiClaude },
+            { name: 'Prompt Engineering', icon: MessageSquareText },
+            { name: 'NLP', icon: Languages },
+            { name: 'Machine Learning (scikit-learn)', icon: SiScikitlearn },
+        ],
+    },
+    {
+        title: 'Languages',
+        icon: Code2,
+        blurb: 'What I write it all in.',
+        items: [
+            { name: 'Python', icon: SiPython },
+            { name: 'TypeScript', icon: SiTypescript },
+            { name: 'JavaScript', icon: SiJavascript },
+            { name: 'Java', icon: FaJava },
+            { name: 'SQL', icon: Database },
+        ],
+    },
+    {
+        title: 'LLM Evaluation & Observability',
+        icon: Gauge,
+        blurb: 'Measuring, tracing and hardening AI systems.',
+        wide: true,
+        items: [
+            { name: 'LangSmith', icon: Activity },
+            { name: 'DeepEval', icon: FlaskConical },
+            { name: 'LLM Tracing', icon: ScanSearch },
+            { name: 'RAG Evaluation', icon: Layers },
+            { name: 'Debugging', icon: Bug },
+            { name: 'AI Security', icon: ShieldCheck },
         ],
     },
     {
@@ -35,9 +71,9 @@ const groups = [
         items: [
             { name: 'React', icon: SiReact },
             { name: 'Next.js', icon: SiNextdotjs },
-            { name: 'TypeScript', icon: SiTypescript },
-            { name: 'JavaScript', icon: SiJavascript },
-            { name: 'Tailwind', icon: SiTailwindcss },
+            { name: 'HTML', icon: SiHtml5 },
+            { name: 'CSS', icon: SiCss3 },
+            { name: 'Tailwind CSS', icon: SiTailwindcss },
         ],
     },
     {
@@ -45,10 +81,9 @@ const groups = [
         icon: Server,
         blurb: 'APIs and services.',
         items: [
-            { name: 'Python', icon: SiPython },
             { name: 'FastAPI', icon: SiFastapi },
             { name: 'Node.js', icon: SiNodedotjs },
-            { name: 'Express', icon: SiExpress },
+            { name: 'Express.js', icon: SiExpress },
             { name: 'Spring Boot', icon: SiSpringboot },
             { name: 'PHP', icon: SiPhp },
         ],
@@ -59,23 +94,26 @@ const groups = [
         blurb: 'Relational, document and vector databases.',
         items: [
             { name: 'PostgreSQL', icon: SiPostgresql },
-            { name: 'pgvector', icon: Layers },
+            { name: 'MySQL', icon: SiMysql },
+            { name: 'MongoDB', icon: SiMongodb },
+            { name: 'Supabase (pgvector)', icon: SiSupabase },
             { name: 'ChromaDB', icon: Aperture },
             { name: 'Qdrant', icon: Hexagon },
-            { name: 'Supabase', icon: SiSupabase },
-            { name: 'MongoDB', icon: SiMongodb },
-            { name: 'MySQL', icon: SiMysql },
         ],
     },
     {
-        title: 'Cloud & DevOps',
+        title: 'Cloud, DevOps & Testing',
         icon: Cloud,
-        blurb: 'Shipping and running it.',
+        blurb: 'Shipping, running and testing it.',
         items: [
-            { name: 'Docker', icon: SiDocker },
             { name: 'Git', icon: SiGit },
+            { name: 'GitHub Actions', icon: SiGithubactions },
+            { name: 'Docker', icon: SiDocker },
+            { name: 'Linux', icon: SiLinux },
+            { name: 'AWS (basic)', icon: SiAmazonwebservices },
             { name: 'Vercel', icon: SiVercel },
             { name: 'Render', icon: SiRender },
+            { name: 'Unit Testing', icon: TestTube2 },
         ],
     },
 ]
