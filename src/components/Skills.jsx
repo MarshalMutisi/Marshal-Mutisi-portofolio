@@ -11,7 +11,7 @@ import {
     Layers, Zap, Code2, Gauge, FlaskConical, ScanSearch, Bug, ShieldCheck, MessageSquareText, Languages,
     TestTube2, ServerCog,
 } from 'lucide-react'
-import { Section, SectionHeading, Reveal } from './ui'
+import { Section, SectionHeading, Reveal, Spotlight } from './ui'
 
 const groups = [
     {
@@ -133,30 +133,30 @@ const Skills = () => (
                 <Reveal
                     key={title}
                     delay={i * 0.06}
-                    className={`group rounded-2xl border border-line bg-surface p-6 transition-colors hover:border-line-strong ${
-                        wide ? 'md:col-span-2' : wideTablet ? 'md:col-span-2 lg:col-span-1' : ''
-                    }`}
+                    className={wide ? 'md:col-span-2' : wideTablet ? 'md:col-span-2 lg:col-span-1' : ''}
                 >
-                    <div className='mb-5 flex items-start gap-3'>
-                        <span className='grid size-10 shrink-0 place-items-center rounded-lg bg-accent/10 text-accent-soft'>
-                            <GroupIcon size={19} />
-                        </span>
-                        <div>
-                            <h3 className='font-medium text-fg'>{title}</h3>
-                            <p className='text-sm text-subtle'>{blurb}</p>
+                    <Spotlight className='group h-full rounded-2xl border border-line bg-surface p-6 transition-colors hover:border-line-strong'>
+                        <div className='mb-5 flex items-start gap-3'>
+                            <span className='grid size-10 shrink-0 place-items-center rounded-lg bg-accent/10 text-accent-soft'>
+                                <GroupIcon size={19} />
+                            </span>
+                            <div>
+                                <h3 className='font-medium text-fg'>{title}</h3>
+                                <p className='text-sm text-subtle'>{blurb}</p>
+                            </div>
                         </div>
-                    </div>
-                    <ul className='flex flex-wrap gap-2'>
-                        {items.map(({ name, icon: Icon }) => (
-                            <li
-                                key={name}
-                                className='flex items-center gap-2 rounded-lg border border-line bg-white/[0.02] px-3 py-1.5 text-sm text-muted transition-colors hover:border-line-strong hover:text-fg'
-                            >
-                                <Icon size={15} />
-                                {name}
-                            </li>
-                        ))}
-                    </ul>
+                        <ul className='flex flex-wrap gap-2'>
+                            {items.map(({ name, icon: Icon }) => (
+                                <li
+                                    key={name}
+                                    className='flex items-center gap-2 rounded-lg border border-line bg-white/[0.02] px-3 py-1.5 text-sm text-muted transition-colors hover:border-line-strong hover:text-fg'
+                                >
+                                    <Icon size={15} />
+                                    {name}
+                                </li>
+                            ))}
+                        </ul>
+                    </Spotlight>
                 </Reveal>
             ))}
         </div>

@@ -3,7 +3,7 @@ import emailjs from '@emailjs/browser'
 import { toast } from 'sonner'
 import { Mail, Phone, Copy, Check, ArrowRight, Loader2 } from 'lucide-react'
 import { SiLinkedin, SiGithub } from 'react-icons/si'
-import { Section, SectionHeading, Reveal } from './ui'
+import { Section, SectionHeading, Reveal, buttonClass, ButtonIcon } from './ui'
 import { profile } from '../data'
 
 const inputClass =
@@ -70,20 +70,20 @@ const Contact = () => {
             />
 
             <div className='grid gap-6 lg:grid-cols-[1fr_1.2fr]'>
-                <Reveal className='space-y-4'>
+                <Reveal className='min-w-0 space-y-4'>
                     <div className='rounded-2xl border border-line bg-surface p-6'>
-                        <p className='font-mono text-[11px] uppercase tracking-wider text-subtle'>Email</p>
+                        <p className='font-mono text-xs uppercase tracking-wider text-subtle sm:text-[13px]'>Email</p>
                         <div className='mt-2 flex items-center justify-between gap-3'>
                             <a
                                 href={`mailto:${profile.email}`}
-                                className='truncate py-1.5 text-lg font-medium text-fg transition-colors hover:text-accent-soft sm:text-xl'
+                                className='min-w-0 truncate py-1.5 text-lg font-medium text-fg transition-colors hover:text-accent-soft sm:text-xl'
                             >
                                 {profile.email}
                             </a>
                             <button
                                 onClick={copyEmail}
                                 aria-label='Copy email address'
-                                className='grid size-9 shrink-0 place-items-center rounded-lg border border-line text-muted transition-colors hover:bg-white/5 hover:text-fg'
+                                className='grid size-10 shrink-0 place-items-center rounded-full border border-white/12 bg-white/[0.03] text-muted transition-colors hover:border-accent-soft/40 hover:bg-accent/10 hover:text-fg'
                             >
                                 {copied ? <Check size={16} className='text-emerald-400' /> : <Copy size={16} />}
                             </button>
@@ -99,12 +99,12 @@ const Contact = () => {
                                     rel='noreferrer'
                                     className='group flex items-center gap-4 p-4 transition-colors hover:bg-white/[0.02]'
                                 >
-                                    <span className='grid size-9 place-items-center rounded-lg bg-accent/10 text-accent-soft'>
+                                    <span className='grid size-9 shrink-0 place-items-center rounded-lg bg-accent/10 text-accent-soft'>
                                         <Icon size={16} />
                                     </span>
                                     <div className='min-w-0 flex-1'>
-                                        <p className='font-mono text-[11px] uppercase tracking-wider text-subtle'>{label}</p>
-                                        <p className='truncate text-sm text-fg'>{value}</p>
+                                        <p className='font-mono text-xs uppercase tracking-wider text-subtle sm:text-[13px]'>{label}</p>
+                                        <p className='truncate text-[15px] text-fg'>{value}</p>
                                     </div>
                                     <ArrowRight
                                         size={16}
@@ -116,7 +116,7 @@ const Contact = () => {
                     </ul>
                 </Reveal>
 
-                <Reveal delay={0.08}>
+                <Reveal delay={0.08} className='min-w-0'>
                     <form
                         ref={form}
                         onSubmit={sendEmail}
@@ -145,7 +145,7 @@ const Contact = () => {
                         <button
                             type='submit'
                             disabled={isSubmitting}
-                            className='inline-flex w-full items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-medium text-white shadow-lg shadow-accent/20 transition-colors hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-60'
+                            className={`${buttonClass('primary', 'md', true)} w-full`}
                         >
                             {isSubmitting ? (
                                 <>
@@ -153,7 +153,7 @@ const Contact = () => {
                                 </>
                             ) : (
                                 <>
-                                    Send message <ArrowRight size={16} />
+                                    Send message <ButtonIcon icon={ArrowRight} />
                                 </>
                             )}
                         </button>

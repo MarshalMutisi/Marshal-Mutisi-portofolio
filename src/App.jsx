@@ -20,7 +20,7 @@ function App() {
         <MotionConfig reducedMotion='user'>
             <div className='min-h-screen bg-bg text-fg'>
                 <Navbar />
-                <main>
+                <main id='main' tabIndex={-1} className='outline-none'>
                     <Hero />
                     <TechMarquee />
                     <About />

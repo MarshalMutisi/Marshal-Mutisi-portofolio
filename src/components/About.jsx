@@ -1,7 +1,7 @@
 import React from 'react'
 import { Sparkles, GraduationCap, Briefcase, MapPin } from 'lucide-react'
 import { Section, SectionHeading, Reveal } from './ui'
-import { profile, projects } from '../data'
+import { profile, projects, education } from '../data'
 
 const stats = [
     { value: `${projects.length + 1}`, label: 'Shipped projects' },
@@ -14,10 +14,10 @@ const facts = [
     {
         icon: GraduationCap,
         label: 'Education',
-        value: 'BSc Computer Science, IU International University of Applied Sciences (2023 – 2026)',
+        value: `${education.degree}, ${education.school} (${education.start} – ${education.end})`,
     },
     { icon: Briefcase, label: 'Experience', value: 'Full Stack Development Intern, Landsiedel NLP Training' },
-    { icon: MapPin, label: 'Location', value: profile.location },
+    { icon: MapPin, label: 'Location', value: `${profile.city} · ${profile.availability}` },
 ]
 
 const About = () => (
